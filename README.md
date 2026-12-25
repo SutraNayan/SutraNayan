@@ -9,7 +9,7 @@ My road here wasn't a straight one. I studied physics in Bangladesh, tutored mat
 ### What I've been building
 
 - **[Maya](https://nayansutradhar.com/projects/maya/)**: I kept missing calls while driving or showing homes, so I'm building a phone assistant to answer them. She speaks English, Spanish, Hindi, and Bengali, the same four languages I do. She's in pilot on her own number, and forwarding my missed calls to her is next.
-- **[OH! Open House Buyer Quiz](https://quiz.sutradharrealty.com/)**: six questions that tell open house visitors what kind of buyer they are, with a few laughs. ([How I built it](https://nayansutradhar.com/projects/open-house-qr/))
+- **[OH! Open House Buyer Quiz](https://quiz.sutradharrealty.com/)**: six questions that tell open house visitors what kind of buyer they are, with a few laughs. ([How I built it](https://nayansutradhar.com/projects/open-house-qr/) · [See the code](https://github.com/SutraNayan/open-house-quiz))
 - **[Sutradhar Realty](https://sutradharrealty.com/)**: my real estate site, with calculators, PDF reports, and a blog in English and Bengali. ([How I built it](https://nayansutradhar.com/projects/sutradhar-realty/))
 
 Some of the code is still private while I clean it up. Until then, the project pages show how things work.
